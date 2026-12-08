@@ -1,0 +1,49 @@
+#include<iostream>
+using namespace std;
+void menu ()
+{
+int choice;
+
+cout<<"------------RESTAURENT MENU -----------------"<<endl;
+cout<<"1.PIZZA "<<endl;
+cout<<"2.BURGER"<<endl;
+cout<<"3.PASTA"<<endl;
+cout<<"4.EXIT"<<endl;
+cout<<"5.THANKYOU"<<endl;
+cout<<"6.INVALID CHOICE"<<endl;
+
+cout<<"ENTER YOUR CHOICE :"<<endl;
+cin>>choice;
+
+if (choice==1)
+{
+cout<<"YOU SELECTED PIZZA";
+menu();
+}
+else if (choice ==2)
+{
+cout<<"YOU SELECTED BURGER";
+menu();
+}
+else if (choice==3)
+{
+cout<<"YOU SELECTED PASTA";
+menu();
+}
+else if (choice==4)
+{
+
+cout<<"EXIT";
+}
+else
+{
+cout<<"INVALID CHOICE";
+menu();
+}
+};
+
+int main ()
+{
+menu();
+return 0 ;
+}
